@@ -1,0 +1,19 @@
+body{
+    background-color: white;
+}
+.Padre{
+    width: 600px;
+    padding: 10px;
+}
+.titulo{
+    background-color: red;
+    color: black;
+    border: 20px solid black;
+    padding: 10px; 
+}   
+.contenido{
+    background-color: yellow;
+    color: blue;
+    border: 20px solid black;
+    padding: 10px;
+}
